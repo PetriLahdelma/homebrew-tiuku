@@ -1,6 +1,6 @@
 cask "tiuku-screen-saver" do
-  version "1.0,2"
-  sha256 "5f196aaa3e4d3b6a26f9f4c0d05dce26b8e6172b0bffb2e5576ce5632d46165a"
+  version "1.0,3"
+  sha256 "0f84937144a490c24f250c36d575cb5cf592dfecadf7a9274bd6ffc74b72dba3"
 
   url "https://github.com/PetriLahdelma/homebrew-tiuku/releases/download/v#{version.csv.first}-r#{version.csv.second}/Tiuku-Screen-Saver-#{version.csv.first}.zip"
   name "Tiuku Screen Saver"
