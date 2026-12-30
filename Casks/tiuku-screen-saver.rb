@@ -1,8 +1,8 @@
 cask "tiuku-screen-saver" do
-  version "1.0"
-  sha256 "6cde8f0899c49073011265b4b12d8de9a5b0cb1225b3d8a73568289112597a16"
+  version "1.0,2"
+  sha256 "5f196aaa3e4d3b6a26f9f4c0d05dce26b8e6172b0bffb2e5576ce5632d46165a"
 
-  url "https://github.com/PetriLahdelma/homebrew-tiuku/releases/download/v#{version}/Tiuku-Screen-Saver-#{version}.zip"
+  url "https://github.com/PetriLahdelma/homebrew-tiuku/releases/download/v#{version.csv.first}-r#{version.csv.second}/Tiuku-Screen-Saver-#{version.csv.first}.zip"
   name "Tiuku Screen Saver"
   desc "Screen saver with animated clock faces"
   homepage "https://www.digitaltableteur.com/work/tiuku"
