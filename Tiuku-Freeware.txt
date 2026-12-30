@@ -1,0 +1,29 @@
+Tiuku Screen Saver
+Freeware license for macOS and Windows
+Copyright © 2026 Petri Lahdelma
+
+You may install and use the Tiuku screen saver free of charge on
+computers you own or manage, at home or at work.
+
+You may share the complete, unchanged release free of charge. Keep
+this license and all copyright and third-party notices with it.
+For the latest version, please share the official download link.
+
+Petri Lahdelma retains ownership of Tiuku. This license does not
+grant permission to sell Tiuku, distribute modified copies, or use
+the Tiuku name or artwork to imply endorsement.
+
+These terms cover only the standalone screen saver. Third-party
+components, including the fonts in the Windows version, remain
+under their own licenses. On Windows, see Licences.txt in the
+Tiuku installation folder.
+
+The screen saver is provided as is, without warranty to the extent
+permitted by law. Nothing here limits rights you have under
+applicable law that cannot be waived.
+
+Downloads
+https://www.digitaltableteur.com/work/tiuku#screen-saver
+
+Support
+https://petrilahdelma.github.io/tiuku-support/
